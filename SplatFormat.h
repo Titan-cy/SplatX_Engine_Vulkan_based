@@ -21,7 +21,7 @@ struct GaussHeader
     
 };
 
-// Payload (16 bytes)
+// Payload (32 bytes)
 
 struct GaussianSplat
 {
